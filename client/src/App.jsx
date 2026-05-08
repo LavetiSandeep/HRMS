@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+//import CanvasCursor from "./components/CanvasCursor";
 import Sidebar from "./components/Sidebar";
 import Dashboard from "./components/Dashboard";
 import Chat from "./components/Chat";
@@ -83,6 +84,9 @@ function App() {
 
   // Show main app if user is authenticated
   return (
+
+    <>
+    
     <div className="flex h-screen bg-gray-50">
       {/* Sidebar */}
       <div className="flex-shrink-0 w-64 bg-white shadow-lg">
@@ -97,6 +101,8 @@ function App() {
       {/* Main Content */}
       <div className="flex-1 overflow-auto bg-gray-50">{renderComponent()}</div>
     </div>
+
+    </>
   );
 }
 
